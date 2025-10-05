@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <title>Do Something Project</title>
+        <link href="https://fonts.googleapis.com/css2?family=Voltaire&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        
+        <div class="wrapper">
+            
+            <div class="header">
+                <h1>Do Something Project</h1>
+            </div>
+            <div class="navigation"><h2>Table of Contents</h2>
+            <ul>
+            <li><a href="Introduction.html">Introduction</a></li>
+            <li>Chapter 1 – The Crumbling of Hopes and Dreams</li>
+            <li>Chapter 2 – Children of War</li>
+            <li>Chapter 3 – A New Life in the New World</li>
+            <li>Chapter 4 – The Working Life</li>
+            <li>Chapter 5 – Husband Material</li>
+            <li>Chapter 6 – Carpe Diem</li>
+            <li>Chapter 7 – Patience and a Condo</li>
+            <li>Chapter 8 – Faith and Fights</li>
+            <li>Chapter 9 – The Gift of Life</li>
+            <li>Chapter 10 – A Mostly Blissful Time</li>
+            <li>Chapter 11 – Trouble in Paradise</li>
+            <li>Chapter 12 – The Gift of Life: What's in a Name?</li>
+            <li>Chapter 13 – Dissolution, End of Illusion</li>
+            <li>Chapter 14 – Anger Management</li>
+            <li>Chapter 15 – Miserability</li>
+            <li>Chapter 16 – Running from Reality</li>
+            <li>Chapter 17 – The First Attempt</li>
+            <li>Chapter 18 – “Mens Sana in Corpore Sano”</li>
+            <li>Chapter 19 – Surviving Grief</li>  
+            <li>Chapter 20 – The Many Roads to Healing</li>
+            <li>Chapter 21 – Back to Bosnia: We Went, We Saw, We Loved</li>
+            <li>Chapter 22 – Home is Where You Feel the Most at Home</li>
+            <li>Epilogue – Living a Blessed Life</li>
+            <li>Acknowledgments</li>
+            <li>About the Author</li>
+        </ul>
+            </div>
+            <div class="content">
+               
+               <h2>Would you like to buy the book?</h2>
+               <button onclick="bookPurchase('yes')">Yes</button>
+               <button onclick="bookPurchase('maybe')">Maybe</button>
+               <button onclick="bookPurchase('no')">No</button>
+               
+               <p id="purchaseCondition"></p>
+               <script>
+               function bookPurchase(book) {
+                   if (book === 'yes') {
+                       document.getElementById("purchaseCondition").innerHTML = 'Smart choice, you can click on the book cover on the right to buy your copy now!';
+                   } else if (book === 'maybe') {
+                       document.getElementById("purchaseCondition").innerHTML = 'OK, there is still time to change your mind!';
+                   } else {
+                       document.getElementById("purchaseCondition").innerHTML = 'Bummer, you are missing out, LOL';
+                   }
+               }    
+                   
+                   
+               </script>
+    
+
+            </div>
+            <div class="ad">
+                <a href="https://www.amazon.com/Luck-Follows-Brave-Refugee-Suicide/dp/1957232064">
+                <img src="ASibic_COVER.jpg" width=100% height=100% alt="Book Cover"/>    
+                </a>
+            </div>
+            
+            
+            <div class="footer">
+            <footer>
+                <p>
+                    Addendum: For this assignment, I stuck with the same theme of <i>Luck Follows the Brave</i> 
+                page color and font scheme that I used before. By using the Holy Grail layout, Flexbook Froggy
+                and Grid Garden, I tried to create a basic layout for the webpage: with separate Header, Footer, 
+                Navigation Area, Main Content Area and Advertisement Area. The image links to Amazon web link for 
+                the book. For JavaScript piece, I was just having fun in trying to get the Yes, No and Maybe 
+                buttons to print a different message, based on what button was clicked. While it took some time to 
+                format everything in the way that I wanted, this was overall a very cool and fun project to work on.</p>
+                <p>Last updated: 
+                    <span id="lastModified"></span>
+                </p>
+            </footer>
+            <script type="text/javascript">
+                var x = document.lastModified;
+                document.getElementById('lastModified').textContent = x;
+            </script>
+            </div>
+            
+        </div>
+        
+    </body>
+</html>
